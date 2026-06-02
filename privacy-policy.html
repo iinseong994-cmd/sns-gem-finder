@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>개인정보처리방침 — SNS 숨은 보석 채널 찾기</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background: #f9f9f7;
+    color: #1a1a1a;
+    line-height: 1.8;
+  }
+
+  header {
+    background: #0f0f13;
+    color: #f0f0f0;
+    padding: 2.5rem 2rem;
+    text-align: center;
+  }
+
+  .header-badge {
+    display: inline-block;
+    font-size: 11px;
+    background: rgba(124,111,205,0.3);
+    color: #a899f5;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+    letter-spacing: 1px;
+    font-weight: 500;
+  }
+
+  header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  header p {
+    font-size: 13px;
+    color: #888;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 3rem 2rem 5rem;
+  }
+
+  .section {
+    background: #fff;
+    border-radius: 14px;
+    border: 1px solid #e8e8e4;
+    padding: 1.75rem 2rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .section h2 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0ec;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .section h2 .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    background: #7c6fcd;
+    color: white;
+    border-radius: 50%;
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .section p {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 10px;
+  }
+
+  .section p:last-child { margin-bottom: 0; }
+
+  .highlight-box {
+    background: #f5f3ff;
+    border-left: 3px solid #7c6fcd;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin: 12px 0;
+    font-size: 13px;
+    color: #4a3f8a;
+  }
+
+  .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .tag {
+    background: #f0f0ec;
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 12px;
+    color: #555;
+  }
+
+  .contact-box {
+    background: #0f0f13;
+    color: #f0f0f0;
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    margin-top: 2rem;
+    text-align: center;
+  }
+
+  .contact-box p { color: #888; font-size: 13px; margin-bottom: 6px; }
+  .contact-box strong { color: #a899f5; font-size: 14px; }
+
+  .updated {
+    text-align: center;
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-badge">PRIVACY POLICY</div>
+  <h1>✨ SNS 숨은 보석 채널 찾기</h1>
+  <p>개인정보처리방침 · Privacy Policy</p>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2><span class="num">1</span> 수집하는 정보</h2>
+    <p>본 확장 프로그램은 사용자의 개인정보를 수집하지 않습니다.</p>
+    <p>사용자가 직접 입력하는 다음 정보는 <strong>사용자의 기기에만</strong> 저장되며, 외부 서버로 전송되지 않습니다.</p>
+    <div class="tag-list">
+      <span class="tag">YouTube Data API 키</span>
+      <span class="tag">검색 키워드</span>
+      <span class="tag">필터 설정값</span>
+    </div>
+    <div class="highlight-box">
+      💡 API 키는 Chrome의 로컬 저장소(chrome.storage.local)에만 저장되며, 사용자 본인만 접근 가능합니다.
+    </div>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">2</span> 정보 사용 방법</h2>
+    <p>입력하신 YouTube API 키는 오직 YouTube Data API v3에 채널 검색 요청을 보내는 용도로만 사용됩니다.</p>
+    <p>검색 결과는 Google의 YouTube Data API로부터 직접 수신되며, 본 확장 프로그램 개발자에게 전달되지 않습니다.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">3</span> 제3자 서비스</h2>
+    <p>본 확장 프로그램은 다음의 외부 API를 사용합니다.</p>
+    <div class="highlight-box">
+      📡 <strong>YouTube Data API v3</strong> (Google LLC)<br>
+      채널 검색 및 통계 데이터 조회에 사용됩니다.<br>
+      Google의 개인정보처리방침이 적용됩니다: <a href="https://policies.google.com/privacy" target="_blank" style="color:#7c6fcd">policies.google.com/privacy</a>
+    </div>
+    <p>YouTube API 사용에 따라 Google의 서비스 약관 및 개인정보처리방침이 함께 적용됩니다.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">4</span> 데이터 보관 및 삭제</h2>
+    <p>저장된 API 키와 키워드는 언제든지 확장 프로그램 내에서 직접 삭제할 수 있습니다.</p>
+    <p>Chrome에서 확장 프로그램을 제거하면 저장된 모든 데이터가 완전히 삭제됩니다.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">5</span> 어린이 개인정보 보호</h2>
+    <p>본 서비스는 만 14세 미만 어린이로부터 고의로 개인정보를 수집하지 않습니다.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">6</span> 방침 변경</h2>
+    <p>본 개인정보처리방침은 필요에 따라 업데이트될 수 있습니다. 변경사항이 있을 경우 이 페이지를 통해 공지됩니다.</p>
+  </div>
+
+  <div class="contact-box">
+    <p>문의사항이 있으시면 아래로 연락해주세요</p>
+    <strong>GitHub Issues를 통해 문의 가능합니다</strong>
+  </div>
+
+  <p class="updated">최종 업데이트: 2025년 6월 2일</p>
+
+</div>
+</body>
+</html>
